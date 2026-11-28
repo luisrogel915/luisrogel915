@@ -1,3 +1,13 @@
+<div align="center">
+  <p>Visitor count</p>
+  <img src="https://profile-counter.glitch.me/luisrogel915/count.svg"/>
+  <br/>
+</div>
+<div>
+  <img src="https://github-readme-stats.vercel.app/api?username=luisrogel915&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luisrogel915&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=luisrogel915&bg_color=212121&color=ffffff&line=404db0&point=ffcd42&area=true&hide_border=true"/>
+</div>
 # 💫 About Me:
 Soy estudiante de Ingeniería en Sistemas y desarrollador autodidacta, apasionado por aprender y construir software. Me enfoco en el desarrollo de aplicaciones web y móviles, y también tengo experiencia en soporte técnico TI. Aquí comparto mis proyectos y lo que voy aprendiendo. Estoy buscando oportunidades junior donde seguir creciendo profesionalmente.
 
